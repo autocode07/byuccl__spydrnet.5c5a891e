@@ -27,7 +27,7 @@ class Instance(Element):
 
     @property
     def reference(self):
-        '''get the definition that this instance is instantiating'''
+        """get the definition that this instance is instantiating"""
         return self._reference
 
     @reference.setter
