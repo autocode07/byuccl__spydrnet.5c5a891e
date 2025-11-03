@@ -4,7 +4,7 @@ from spydrnet.ir.views.outerpinsview import OuterPinsView
 from spydrnet.global_state import global_callback
 
 
-class Instance(Element):
+class Instance():
     """
     netlist instance of a netlist definition. Instances are literally instances of definitions and they reside inside definitions.
     Function names have been set to adjust for the potential confusion that could arise because instances both have a parent definition and have definitions which they reference.
